@@ -1,0 +1,22 @@
+# Inference dependencies of the TIFA Git submodule, which has no package metadata.
+[project]
+name = "tifa-oto-ini-tifa-runtime"
+version = "0.0.0"
+dependencies = [
+    "colorednoise",
+    "einops>=0.7.0",
+    "g2pflow>=0.3.0,<0.4.0",
+    "h5py",
+    "librosa>=1.0",
+    "lightning",
+    "loguru",
+    "matplotlib",
+    "numba",
+    "numpy",
+    "omegaconf",
+    "pydantic>=2.11,<3.0",
+    "scipy>=1.10.0",
+    "textgrid>=1.6.1",
+    "torch>=2.15",
+    "torchmetrics",
+]
